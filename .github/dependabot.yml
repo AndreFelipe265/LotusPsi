@@ -1,10 +1,12 @@
-# Atualizações de dependências automatizadas e agrupadas.
+# Atualizações automáticas desativadas (dependências atualizadas apenas manualmente).
+# Para reativar, remova `open-pull-requests-limit: 0` ou ajuste para um número positivo.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /app
     schedule:
       interval: weekly
+    open-pull-requests-limit: 0
     commit-message:
       prefix: "chore"
     groups:
@@ -15,6 +17,7 @@ updates:
     directory: /app/src-tauri
     schedule:
       interval: weekly
+    open-pull-requests-limit: 0
     commit-message:
       prefix: "chore"
     groups:
@@ -25,6 +28,7 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    open-pull-requests-limit: 0
     commit-message:
       prefix: "chore"
 
